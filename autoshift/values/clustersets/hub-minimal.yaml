@@ -19,6 +19,17 @@
 # Minimum Hub Cluster Configuration
 hubClusterSets:
   hub:
+    config:
+      gitops:
+        teams:
+          dev:
+            gitops_rbac_policies:
+              - 'g, openshift-systems, role:admin'
+              - 'g, openshift-dev-leads, role:admin'
+              - 'g, openshift-developers, role:readonly'
+          test:
+            gitops_rbac_policies:
+              - 'g, openshift-systems, role:admin'
     labels:
       # Required: OpenShift version for image mirroring and compatibility
       openshift-version: '4.21.37'
