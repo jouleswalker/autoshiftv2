@@ -48,7 +48,7 @@ hubClusterSets:
       # gitops-namespace: 'openshift-gitops'  # Override ArgoCD namespace per-cluster
       gitops-cluster-ca-bundle: 'true'
       gitops-console-plugin: 'true'
-      autoshift.io/gitops-dev: 'true'
+      gitops-dev: 'true'
       gitops-dev-team-test: 'hub'
       gitops-dev-team-dev: 'hub'
       
