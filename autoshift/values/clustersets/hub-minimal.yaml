@@ -59,7 +59,7 @@ hubClusterSets:
       # =======================================================================
       # Web Terminal
       # =======================================================================
-      web-terminal: 'false'
+      web-terminal: 'true'
       web-terminal-subscription-name: web-terminal
       web-terminal-channel: fast
       web-terminal-version: 'web-terminal.v1.13.0'
