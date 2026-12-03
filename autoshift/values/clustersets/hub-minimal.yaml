@@ -19,18 +19,6 @@
 # Minimum Hub Cluster Configuration
 hubClusterSets:
   hub:
-    config:
-      quay:
-        bootstrap:
-          userInitialize: true
-          xhrOnly: false
-      uwm:
-        prometheus:
-          retention: '24h'
-          storage: '10Gi'
-        thanosRuler:
-          retention: '24h'
-          storage: '5Gi'
     labels:
       # Required: OpenShift version for image mirroring and compatibility
       openshift-version: '4.21.37'
@@ -60,23 +48,10 @@ hubClusterSets:
       # acm-search-storage-class: 'ocs-storagecluster-ceph-rbd'
       # acm-search-storage-size: '100Gi'
       #lab-test: 'true'
-      ### Quay
-      quay: 'true'
-      quay-subscription-name: quay-operator
-      quay-channel: stable-3.18
-      quay-source: redhat-operators
-      quay-source-namespace: openshift-marketplace
       ### Cluster install, enabled in Module 3. Removing these withdraws the
       ### cluster-install policies while the spoke is still provisioning.
       cluster-install: 'true'
       acm-enable-provisioning: 'true'
-      ### Node Feature Discovery MOD 6
-      node-feature-discovery: 'false'
-      node-feature-discovery-subscription-name: nfd
-      node-feature-discovery-channel: stable
-      node-feature-discovery-source: redhat-operators
-      node-feature-discovery-source-namespace: openshift-marketplace
-      node-feature-discovery-version: 'nfd.4.20.0-202608311652'
       ### User Workload Monitoring
       uwm: 'true'
       ### console
@@ -84,18 +59,18 @@ hubClusterSets:
       # =======================================================================
       # Web Terminal
       # =======================================================================
-      web-terminal: 'false'
-      web-terminal-subscription-name: web-terminal
-      web-terminal-channel: fast
-      web-terminal-version: 'web-terminal.v1.13.0'
-      web-terminal-source: redhat-operators
-      web-terminal-source-namespace: openshift-marketplace
+      #web-terminal: 'false'
+      #web-terminal-subscription-name: web-terminal
+      #web-terminal-channel: fast
+      #web-terminal-version: 'web-terminal.v1.13.0'
+      #web-terminal-source: redhat-operators
+      #web-terminal-source-namespace: openshift-marketplace
        ### Developer Spaces
-      dev-spaces: 'true'
-      dev-spaces-subscription-name: devspaces
-      dev-spaces-version: 'devspacesoperator.v3.30.2'
-      dev-spaces-channel: stable
-      dev-spaces-source: redhat-operators
-      dev-spaces-source-namespace: openshift-marketplace
+      #dev-spaces: 'true'
+      #dev-spaces-subscription-name: devspaces
+      #dev-spaces-version: 'devspacesoperator.v3.30.2'
+      #dev-spaces-channel: stable
+      #dev-spaces-source: redhat-operators
+      #dev-spaces-source-namespace: openshift-marketplace
 
-      console: "true"
+      #console: "true"
