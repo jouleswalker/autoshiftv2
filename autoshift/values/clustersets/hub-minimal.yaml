@@ -35,6 +35,7 @@ hubClusterSets:
       gitops-source: redhat-operators
       gitops-source-namespace: openshift-marketplace
       # gitops-namespace: 'openshift-gitops'  # Override ArgoCD namespace per-cluster
+      gitops-console-plugin: 'true'
 
       ### Advanced Cluster Management (AUTOMATIC)
       # ACM is automatically installed on all hub clustersets by policy
@@ -45,3 +46,5 @@ hubClusterSets:
       acm-search-storage: 'true'
       # acm-search-storage-class: 'ocs-storagecluster-ceph-rbd'
       # acm-search-storage-size: '100Gi'
+      ### AutoShift Console Plugin
+      autoshift-console: 'true' # AutoShift section in the Fleet management perspective
